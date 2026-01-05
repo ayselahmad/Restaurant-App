@@ -1,0 +1,158 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Aysel\\Desktop\\Projectgit\\RestaurantApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7392C826-1C96-4ECC-A378-F7F8E7A55D49}|RestaurantApp\\RestaurantApp.csproj|c:\\users\\aysel\\desktop\\projectgit\\restaurantapp\\restaurantapp\\validation\\createreservationvalidation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7392C826-1C96-4ECC-A378-F7F8E7A55D49}|RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\validation\\createreservationvalidation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7392C826-1C96-4ECC-A378-F7F8E7A55D49}|RestaurantApp\\RestaurantApp.csproj|c:\\users\\aysel\\desktop\\projectgit\\restaurantapp\\restaurantapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7392C826-1C96-4ECC-A378-F7F8E7A55D49}|RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7392C826-1C96-4ECC-A378-F7F8E7A55D49}|RestaurantApp\\RestaurantApp.csproj|c:\\users\\aysel\\desktop\\projectgit\\restaurantapp\\restaurantapp\\dtos\\createreservationrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7392C826-1C96-4ECC-A378-F7F8E7A55D49}|RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\dtos\\createreservationrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7392C826-1C96-4ECC-A378-F7F8E7A55D49}|RestaurantApp\\RestaurantApp.csproj|c:\\users\\aysel\\desktop\\projectgit\\restaurantapp\\restaurantapp\\data\\entities\\reservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7392C826-1C96-4ECC-A378-F7F8E7A55D49}|RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\data\\entities\\reservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7392C826-1C96-4ECC-A378-F7F8E7A55D49}|RestaurantApp\\RestaurantApp.csproj|c:\\users\\aysel\\desktop\\projectgit\\restaurantapp\\restaurantapp\\data\\entities\\diningtable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7392C826-1C96-4ECC-A378-F7F8E7A55D49}|RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\data\\entities\\diningtable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7392C826-1C96-4ECC-A378-F7F8E7A55D49}|RestaurantApp\\RestaurantApp.csproj|c:\\users\\aysel\\desktop\\projectgit\\restaurantapp\\restaurantapp\\data\\entities\\restaurant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7392C826-1C96-4ECC-A378-F7F8E7A55D49}|RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\data\\entities\\restaurant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7392C826-1C96-4ECC-A378-F7F8E7A55D49}|RestaurantApp\\RestaurantApp.csproj|c:\\users\\aysel\\desktop\\projectgit\\restaurantapp\\restaurantapp\\validation\\createrestaurantvalidation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7392C826-1C96-4ECC-A378-F7F8E7A55D49}|RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\validation\\createrestaurantvalidation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7392C826-1C96-4ECC-A378-F7F8E7A55D49}|RestaurantApp\\RestaurantApp.csproj|c:\\users\\aysel\\desktop\\projectgit\\restaurantapp\\restaurantapp\\data\\context\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7392C826-1C96-4ECC-A378-F7F8E7A55D49}|RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\data\\context\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CreateReservationRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Aysel\\Desktop\\Projectgit\\RestaurantApp\\RestaurantApp\\Dtos\\CreateReservationRequest.cs",
+              "RelativeDocumentMoniker": "RestaurantApp\\Dtos\\CreateReservationRequest.cs",
+              "ToolTip": "C:\\Users\\Aysel\\Desktop\\Projectgit\\RestaurantApp\\RestaurantApp\\Dtos\\CreateReservationRequest.cs",
+              "RelativeToolTip": "RestaurantApp\\Dtos\\CreateReservationRequest.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA4AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T10:40:36.652Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CreateReservationValidation.cs",
+              "DocumentMoniker": "C:\\Users\\Aysel\\Desktop\\Projectgit\\RestaurantApp\\RestaurantApp\\Validation\\CreateReservationValidation.cs",
+              "RelativeDocumentMoniker": "RestaurantApp\\Validation\\CreateReservationValidation.cs",
+              "ToolTip": "C:\\Users\\Aysel\\Desktop\\Projectgit\\RestaurantApp\\RestaurantApp\\Validation\\CreateReservationValidation.cs",
+              "RelativeToolTip": "RestaurantApp\\Validation\\CreateReservationValidation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAABgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T10:40:30.647Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DiningTable.cs",
+              "DocumentMoniker": "C:\\Users\\Aysel\\Desktop\\Projectgit\\RestaurantApp\\RestaurantApp\\Data\\Entities\\DiningTable.cs",
+              "RelativeDocumentMoniker": "RestaurantApp\\Data\\Entities\\DiningTable.cs",
+              "ToolTip": "C:\\Users\\Aysel\\Desktop\\Projectgit\\RestaurantApp\\RestaurantApp\\Data\\Entities\\DiningTable.cs",
+              "RelativeToolTip": "RestaurantApp\\Data\\Entities\\DiningTable.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAzwBAAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T08:44:03.279Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Aysel\\Desktop\\Projectgit\\RestaurantApp\\RestaurantApp\\Program.cs",
+              "RelativeDocumentMoniker": "RestaurantApp\\Program.cs",
+              "ToolTip": "C:\\Users\\Aysel\\Desktop\\Projectgit\\RestaurantApp\\RestaurantApp\\Program.cs",
+              "RelativeToolTip": "RestaurantApp\\Program.cs",
+              "ViewState": "AgIAAEgBAAAAAAAAAAAuwF4BAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T15:41:42.392Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Restaurant.cs",
+              "DocumentMoniker": "C:\\Users\\Aysel\\Desktop\\Projectgit\\RestaurantApp\\RestaurantApp\\Data\\Entities\\Restaurant.cs",
+              "RelativeDocumentMoniker": "RestaurantApp\\Data\\Entities\\Restaurant.cs",
+              "ToolTip": "C:\\Users\\Aysel\\Desktop\\Projectgit\\RestaurantApp\\RestaurantApp\\Data\\Entities\\Restaurant.cs",
+              "RelativeToolTip": "RestaurantApp\\Data\\Entities\\Restaurant.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T15:42:55.071Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Reservation.cs",
+              "DocumentMoniker": "C:\\Users\\Aysel\\Desktop\\Projectgit\\RestaurantApp\\RestaurantApp\\Data\\Entities\\Reservation.cs",
+              "RelativeDocumentMoniker": "RestaurantApp\\Data\\Entities\\Reservation.cs",
+              "ToolTip": "C:\\Users\\Aysel\\Desktop\\Projectgit\\RestaurantApp\\RestaurantApp\\Data\\Entities\\Reservation.cs",
+              "RelativeToolTip": "RestaurantApp\\Data\\Entities\\Reservation.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAA5wBMAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T18:04:28.02Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CreateRestaurantValidation.cs",
+              "DocumentMoniker": "C:\\Users\\Aysel\\Desktop\\Projectgit\\RestaurantApp\\RestaurantApp\\Validation\\CreateRestaurantValidation.cs",
+              "RelativeDocumentMoniker": "RestaurantApp\\Validation\\CreateRestaurantValidation.cs",
+              "ToolTip": "C:\\Users\\Aysel\\Desktop\\Projectgit\\RestaurantApp\\RestaurantApp\\Validation\\CreateRestaurantValidation.cs",
+              "RelativeToolTip": "RestaurantApp\\Validation\\CreateRestaurantValidation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T18:09:08.158Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Aysel\\Desktop\\Projectgit\\RestaurantApp\\RestaurantApp\\Data\\Context\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "RestaurantApp\\Data\\Context\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Aysel\\Desktop\\Projectgit\\RestaurantApp\\RestaurantApp\\Data\\Context\\AppDbContext.cs",
+              "RelativeToolTip": "RestaurantApp\\Data\\Context\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T16:26:10.301Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
